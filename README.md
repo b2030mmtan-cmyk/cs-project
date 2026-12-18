@@ -24,6 +24,17 @@
   - (method): _displayDecks()_ - Displays all the decks of a user in a formatted form using N. DeckTitle, where the number (N) is index + 1 to avoid starting with zero.
   - (method): _deleteDeck()_ - Pops the index (N input - 1) of a user's chosen deck.
   - (method): _combineDeck()_ - Combines the questions of two decks into one deck, the old decks are deleted.
+Session Class
+- **Session Class**
+  - (atr): _deckTitle_ - Title of the deck that was studied, string. Stored as a copy so the record stays valid even if the deck is later deleted or combined.
+  - (atr): _subject_ - Subject area of the deck studied, copied from the Deck.
+  - (atr): _difficulty_ - Difficulty level of the deck studied, copied from the Deck.
+  - (atr): _totalQuestions_ - Number of cards answered in the session, starts at 0.
+  - (atr): _correctAnswers_ - Number of cards answered correctly, starts at 0.
+  - (atr): _dateTime_ - Date and time of study session.
+  - (method): _recordAnswer()_ - Takes whether the user's answer was correct, adds 1 to totalQuestions, and adds 1 to correctAnswers if correct.
+  - (method): _getScore()_ - Returns the score as correctAnswers out of totalQuestions (e.g., "7 out of 10").
+  - (method): _displaySummary()_ - Displays the deck title, date and time, and the final score at the end of a quiz.
 - **Deck Class**
   - (atr): _title_ - Title of the deck, string input.
   - (atr): _cards_ - List of all cards a deck has, starts as an empty list.
