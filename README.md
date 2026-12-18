@@ -19,11 +19,15 @@
 - **User Class**
   - (atr): _username_ - What the system will call the user, string input.
   - (atr): _decks_ - List of all decks a user has, starts as an empty list.
+  - (atr): _sessions_ - List of all sessions a user has completed, starts as an empty list.
   - (method): _studyDeck()_ - Starts a quiz which goes over all the elements of a certain deck of choice, uses the methods of the card based on the class of the card.
   - (method): _addDeck()_ - Appends a deck to the list.
   - (method): _displayDecks()_ - Displays all the decks of a user in a formatted form using N. DeckTitle, where the number (N) is index + 1 to avoid starting with zero.
   - (method): _deleteDeck()_ - Pops the index (N input - 1) of a user's chosen deck.
   - (method): _combineDeck()_ - Combines the questions of two decks into one deck, the old decks are deleted.
+  - (method): _viewDeck()_ - Displays the cards and details of a deck.
+  - (method): _selectDeck()_ - Prompts the user to pick a deck and returns it to the program.
+  - (method): _displaySessions()_ - Displays all the sessions of a user in a formatted form using N. DeckTitle - Score, where the number (N) is index + 1 to avoid starting with zero. If the user has no sessions yet, it displays a message saying so. 
 Session Class
 - **Deck Class**
   - (atr): _title_ - Title of the deck, string input.
