@@ -5,7 +5,7 @@
 ### Decked Out!: Flashcard Study Buddy
 ### Section			   	      :   9 - Magnesium
 ### Group Members			    :   DEL VALLE, RENACIDO, TAN
-### Date (Proposal Date)  :   13 November 2026 
+### Date (Proposal Date)  :   13 November 2026, Revised 18 December 2026 
 
 ### Project Description:
 
