@@ -25,6 +25,14 @@
   - (method): _deleteDeck()_ - Pops the index (N input - 1) of a user's chosen deck.
   - (method): _combineDeck()_ - Combines the questions of two decks into one deck, the old decks are deleted.
 Session Class
+- **Deck Class**
+  - (atr): _title_ - Title of the deck, string input.
+  - (atr): _cards_ - List of all cards a deck has, starts as an empty list.
+  - (atr): _difficulty_ - Difficulty of the deck, integer input, **1 being the easiest, 5 being the hardest**.
+  - (atr): _subjectArea_ - Subject area of the deck, string input.
+  - (method): _addCard()_ - Appends a card to the deck.
+  - (method): _deleteCard()_ - Pops the index (N - 1) of a user's chosen card.
+  - (method): _displayCards()_ - Displays all the cards of a deck in a formatted form using N. CardQuestion, where the number (N) is index + 1 to avoid starting with zero.
 - **Session Class**
   - (atr): _deckTitle_ - Title of the deck that was studied, string. Stored as a copy so the record stays valid even if the deck is later deleted or combined.
   - (atr): _subject_ - Subject area of the deck studied, copied from the Deck.
@@ -35,14 +43,6 @@ Session Class
   - (method): _recordAnswer()_ - Takes whether the user's answer was correct, adds 1 to totalQuestions, and adds 1 to correctAnswers if correct.
   - (method): _getScore()_ - Returns the score as correctAnswers out of totalQuestions (e.g., "7 out of 10").
   - (method): _displaySummary()_ - Displays the deck title, date and time, and the final score at the end of a quiz.
-- **Deck Class**
-  - (atr): _title_ - Title of the deck, string input.
-  - (atr): _cards_ - List of all cards a deck has, starts as an empty list.
-  - (atr): _difficulty_ - Difficulty of the deck, integer input, **1 being the easiest, 5 being the hardest**.
-  - (atr): _subjectArea_ - Subject area of the deck, string input.
-  - (method): _addCard()_ - Appends a card to the deck.
-  - (method): _deleteCard()_ - Pops the index (N - 1) of a user's chosen card.
-  - (method): _displayCards()_ - Displays all the cards of a deck in a formatted form using N. CardQuestion, where the number (N) is index + 1 to avoid starting with zero.
 - **Card Class**
   - _abstract class which serves as the blueprint for the type-specific card classes_
   - (atr): _question_ - Question of the card that the system will prompt, string input.
