@@ -72,7 +72,7 @@ Session Class
   - (method): _displayQuestion()_ - Displays the question content and prompting the user to answer, inherited from Card Class.
   - (method): _checkAnswer()_ - Compares input to accepted value (answer) and returns a remark on the result, inherited from Card Class. 
 - **Class Diagram**
-<img width="1021" height="707" alt="image" src="https://github.com/user-attachments/assets/7655fd8d-c163-4a68-8eb0-391241f641e0" />
+<img width="1206" height="675" alt="image" src="https://github.com/user-attachments/assets/6e705709-1c84-4c73-a400-c993af3239b2" />
 
 - **Interactions**
   - User-Deck and Deck-Card has a one-to-many composition relationship.
