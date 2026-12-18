@@ -27,6 +27,8 @@
 - **Deck Class**
   - (atr): _title_ - Title of the deck, string input.
   - (atr): _cards_ - List of all cards a deck has, starts as an empty list.
+  - (atr): _difficulty_ - Difficulty of the deck, integer input.
+  - (atr): _subjectArea_ - Subject area of the deck, string input.
   - (method): _addCard()_ - Appends a card to the deck.
   - (method): _deleteCard()_ - Pops the index (N - 1) of a user's chosen card.
   - (method): _displayCards()_ - Displays all the cards of a deck in a formatted form using N. CardQuestion, where the number (N) is index + 1 to avoid starting with zero.
